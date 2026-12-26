@@ -1,0 +1,13 @@
+# A vulnerable sim environment config (see README example).
+recording:
+  camera_dir: /data/sim/camera
+  lidar_dir: /data/sim/lidar
+  retention_days: 0
+  size_cap_gb: 0
+storage:
+  access_control: false
+physics:
+  host: 0.0.0.0
+  port: 11345
+resources:
+  - https://example.com/meshes/factory.stl

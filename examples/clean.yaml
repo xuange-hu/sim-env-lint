@@ -1,0 +1,10 @@
+# A clean sim environment config: no findings (CI dogfood target).
+recording:
+  camera_dir: /data/sim/camera
+  retention_days: 30
+  size_cap_gb: 100
+storage:
+  access_control: true
+physics:
+  host: 127.0.0.1
+  port: 11345

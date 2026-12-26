@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sim-env-lint"
+version = "0.1.0"
+description = "Audit embodied-AI simulation environment configs (Gazebo/Isaac Sim worlds) for sensor-data retention exposure, physics-engine network exposure and external-resource supply-chain fetches."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "xuange-hu", email = "2149394574@qq.com" }]
+keywords = ["simulation", "gazebo", "isaac-sim", "robot", "security", "privacy", "audit"]
+
+[project.scripts]
+sim-env-lint = "sim_env_lint.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
